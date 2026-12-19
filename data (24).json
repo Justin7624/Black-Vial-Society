@@ -1,0 +1,2515 @@
+{
+  "updated": "2026-12-19",
+  "guide": [
+    {
+      "key": "glp3rt",
+      "name": "GLP-3RT (Retatrutide)",
+      "badge": "Weight",
+      "category": "weight",
+      "short": "Strong appetite support; many use it to help cut cravings and stay full longer.",
+      "onset": "Some notice appetite changes within 1–2 weeks; results build over time.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5 mg",
+        "5mg kit x10",
+        "10 mg",
+        "10mg kit x10",
+        "15 mg",
+        "20 mg",
+        "20mg kit x10",
+        "30 mg",
+        "30mg kit x10",
+        "40 mg",
+        "40mg kit x10",
+        "50 mg",
+        "50mg kit x10",
+        "60 mg",
+        "60mg kit x10"
+      ],
+      "stock": {
+        "5 mg": 203,
+        "5mg kit x10": 20,
+        "10 mg": 193,
+        "10mg kit x10": 19,
+        "15 mg": 73,
+        "20 mg": 243,
+        "20mg kit x10": 24,
+        "30 mg": 299,
+        "30mg kit x10": 29,
+        "40 mg": 220,
+        "40mg kit x10": 22,
+        "50 mg": 290,
+        "50mg kit x10": 29,
+        "60 mg": 386,
+        "60mg kit x10": 38
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "glp2tz",
+      "name": "GLP-2TZ (Tirzepatide)",
+      "badge": "Weight",
+      "category": "weight",
+      "short": "Helps reduce appetite and can support steadier blood sugar.",
+      "onset": "Typically gradual—many describe changes week by week.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5 mg",
+        "5mg kit x10",
+        "10 mg",
+        "10mg kit x10",
+        "15 mg",
+        "20 mg",
+        "20mg kit x10",
+        "30 mg",
+        "30mg kit x10",
+        "40 mg",
+        "40mg kit x10",
+        "50 mg",
+        "50mg kit x10",
+        "60 mg",
+        "60mg kit x10",
+        "100 mg",
+        "100mg kit x10"
+      ],
+      "stock": {
+        "5 mg": 10,
+        "5mg kit x10": 1,
+        "10 mg": 138,
+        "10mg kit x10": 13,
+        "15 mg": 82,
+        "20 mg": 209,
+        "20mg kit x10": 20,
+        "30 mg": 155,
+        "30mg kit x10": 15,
+        "40 mg": 292,
+        "40mg kit x10": 29,
+        "50 mg": 332,
+        "50mg kit x10": 33,
+        "60 mg": 183,
+        "60mg kit x10": 18,
+        "100 mg": 25,
+        "100mg kit x10": 2
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "glp1sg",
+      "name": "GLP-1SG (Semaglutide)",
+      "badge": "Weight",
+      "category": "weight",
+      "short": "Popular for appetite control—can make smaller meals feel satisfying.",
+      "onset": "Many notice appetite changes within a few weeks.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5 mg",
+        "5mg kit x10",
+        "10 mg",
+        "10mg kit x10",
+        "15 mg",
+        "15mg kit x10",
+        "20 mg",
+        "20mg kit x10",
+        "30 mg"
+      ],
+      "stock": {
+        "5 mg": 14,
+        "5mg kit x10": 1,
+        "10 mg": 62,
+        "10mg kit x10": 6,
+        "15 mg": 10,
+        "15mg kit x10": 1,
+        "20 mg": 66,
+        "20mg kit x10": 6,
+        "30 mg": 50
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "survodutide",
+      "name": "Survodutide",
+      "badge": "Weight",
+      "category": "weight",
+      "short": "Dual-agonist research peptide explored for metabolic and weight-related pathways.",
+      "onset": "Gradual, often over weeks",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "10 mg"
+      ],
+      "stock": {
+        "10 mg": 7
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "re13",
+      "name": "GLP-3RT 10mg + Elora 3mg",
+      "badge": "Weight",
+      "category": "weight",
+      "short": "GLP Peptides",
+      "onset": "",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "13 mg"
+      ],
+      "stock": {
+        "13 mg": 20
+      },
+      "more": "<p>GLP-3RT 10mg + Elora 3mg · RE13</p>",
+      "noCalculator": true
+    },
+    {
+      "key": "eloralintide",
+      "name": "Eloralintide",
+      "badge": "Weight",
+      "category": "weight",
+      "short": "GLP Peptides",
+      "onset": "",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5 mg",
+        "10 mg"
+      ],
+      "stock": {
+        "5 mg": 99,
+        "10 mg": 109
+      },
+      "more": "<p>Eloralintide · ELOR5, ELOR10</p>",
+      "noCalculator": true
+    },
+    {
+      "key": "cagrilintide",
+      "name": "Cagrilintide",
+      "badge": "Weight",
+      "category": "weight",
+      "short": "Amylin-pathway support—often described as “quieting food noise.”",
+      "onset": "Gradual over weeks.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5 mg",
+        "5mg kit x10",
+        "10 mg",
+        "10mg kit x10"
+      ],
+      "stock": {
+        "5 mg": 67,
+        "5mg kit x10": 6,
+        "10 mg": 117,
+        "10mg kit x10": 11
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "GLP-3RT5mgCag5mg",
+      "name": "GLP-3RT 5mg + Cag 5mg (10mg)",
+      "badge": "Weight",
+      "category": "weight",
+      "short": "Enhance appetite suppression, improve blood sugar control, and support more significant fat loss through complementary hormonal pathways.",
+      "onset": "Gradual over weeks.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "10 mg",
+        "10mg kit x10"
+      ],
+      "stock": {
+        "10 mg": 10,
+        "10mg kit x10": 1
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "motsc",
+      "name": "MOTS-C",
+      "badge": "Metabolic",
+      "category": "energy",
+      "short": "Metabolism/energy support—some describe better stamina and “cleaner” energy.",
+      "onset": "Subtle at first; often discussed as building over weeks.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "10 mg",
+        "10mg kit x10",
+        "30 mg",
+        "40 mg",
+        "40mg kit x10"
+      ],
+      "stock": {
+        "10 mg": 82,
+        "10mg kit x10": 8,
+        "30 mg": 7,
+        "40 mg": 128,
+        "40mg kit x10": 12
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "bpc157",
+      "name": "BPC-157",
+      "badge": "Recovery",
+      "category": "healing",
+      "short": "Often used for injury recovery—tendons, joints, and “nagging” aches.",
+      "onset": "Some feel relief in days; deeper recovery takes longer.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "10 mg",
+        "10mg kit x10",
+        "20 mg",
+        "20mg kit x10"
+      ],
+      "stock": {
+        "10 mg": 32,
+        "10mg kit x10": 3,
+        "20 mg": 30,
+        "20mg kit x10": 3
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "wolverinebpc5mgtb5mg",
+      "name": "BPC 5mg + TB 5mg (Combo)",
+      "badge": "Recovery",
+      "category": "healing",
+      "short": "Combo recovery vial—often used for joints, mobility, and soft tissue repair support.",
+      "onset": "Often described as gradual over weeks.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "10 mg",
+        "10mg kit x10"
+      ],
+      "stock": {
+        "10 mg": 208,
+        "10mg kit x10": 20
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "wolverinebpc10mgtb10",
+      "name": "BPC 10mg + TB 10mg (Combo)",
+      "badge": "Recovery",
+      "category": "healing",
+      "short": "Higher strength combo—aimed at longer recovery runs and stubborn issues.",
+      "onset": "Often described as gradual over weeks.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "20 mg",
+        "20mg kit x10"
+      ],
+      "stock": {
+        "20 mg": 116,
+        "20mg kit x10": 11
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "ta-1",
+      "name": "TA-1 (Thymosin Alpha-1)",
+      "badge": "Recovery",
+      "category": "healing",
+      "short": "Immune-support peptide commonly researched for recovery, resilience, and overall wellness support.",
+      "onset": "Research effects are commonly noted within several days to a few weeks depending on protocol and consistency.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5 mg",
+        "10 mg"
+      ],
+      "stock": {
+        "5 mg": 0,
+        "10 mg": 20
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "tb500",
+      "name": "TB500 (Thymosin B4 Acetate)",
+      "badge": "Recovery",
+      "category": "healing",
+      "short": "Commonly used to support mobility, recovery, and soft tissue repair.",
+      "onset": "Usually described as building over weeks.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5 mg",
+        "5mg kit x10",
+        "10 mg",
+        "10mg kit x10"
+      ],
+      "stock": {
+        "5 mg": 10,
+        "5mg kit x10": 1,
+        "10 mg": 42,
+        "10mg kit x10": 4
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "melanotan",
+      "name": "Melanotan",
+      "badge": "Tanning",
+      "category": "tanning",
+      "short": "Supports tanning response—can help deepen tone with less sun exposure.",
+      "onset": "Often noticeable over days to weeks.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "10 mg",
+        "10mg kit x10"
+      ],
+      "stock": {
+        "10 mg": 43,
+        "10mg kit x10": 4
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "melanotan2",
+      "name": "Melanotan 2",
+      "badge": "Tanning",
+      "category": "tanning",
+      "short": "Similar tanning support—many describe faster/deeper results than MT-1.",
+      "onset": "Often noticeable over days to weeks.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "10 mg",
+        "10mg kit x10"
+      ],
+      "stock": {
+        "10 mg": 45,
+        "10mg kit x10": 4
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "glow",
+      "name": "GLOW",
+      "badge": "Wellness",
+      "category": "energy",
+      "short": "Beauty-style blend—marketed for skin glow, tone, and overall wellness vibes.",
+      "onset": "Usually gradual (weeks+).",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "70 mg",
+        "70mg kit x10"
+      ],
+      "stock": {
+        "70 mg": 57,
+        "70mg kit x10": 5
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "klow",
+      "name": "KLOW",
+      "badge": "Wellness",
+      "category": "energy",
+      "short": "Wellness blend—often described as “feel-good” support and body balance.",
+      "onset": "Usually gradual (weeks+).",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "80 mg",
+        "80mg kit x10"
+      ],
+      "stock": {
+        "80 mg": 270,
+        "80mg kit x10": 27
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "nad",
+      "name": "NAD+",
+      "badge": "Wellness",
+      "category": "energy",
+      "short": "Energy + clarity support—people use it for a “reset” feeling and better drive.",
+      "onset": "Some feel it same-day; others notice gradually.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "100 mg",
+        "500 mg",
+        "500mg kit x10",
+        "1000 mg",
+        "1000mg kit x10"
+      ],
+      "stock": {
+        "100 mg": 83,
+        "500 mg": 220,
+        "500mg kit x10": 22,
+        "1000 mg": 79,
+        "1000mg kit x10": 7
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "ipamorelin",
+      "name": "Ipamorelin",
+      "badge": "Wellness",
+      "category": "energy",
+      "short": "GH-support peptide—used for recovery, sleep quality, and body composition goals.",
+      "onset": "Often subtle; tends to be gradual.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5 mg",
+        "5mg kit x10",
+        "10 mg",
+        "10mg kit x10"
+      ],
+      "stock": {
+        "5 mg": 18,
+        "5mg kit x10": 1,
+        "10 mg": 88,
+        "10mg kit x10": 8
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "tesamorelin",
+      "name": "Tesamorelin",
+      "badge": "Wellness",
+      "category": "energy",
+      "short": "Often used for body composition—especially “stubborn” midsection goals.",
+      "onset": "Gradual over weeks to months.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5 mg",
+        "5mg kit x10",
+        "10 mg",
+        "10mg kit x10",
+        "20 mg",
+        "20mg kit x10"
+      ],
+      "stock": {
+        "5 mg": 17,
+        "5mg kit x10": 1,
+        "10 mg": 118,
+        "10mg kit x10": 11,
+        "20 mg": 89,
+        "20mg kit x10": 8
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "ti10",
+      "name": "Tesa 5mg + IPA 5mg",
+      "badge": "Wellness",
+      "category": "energy",
+      "short": "GH Secretagogues",
+      "onset": "",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "10 mg"
+      ],
+      "stock": {
+        "10 mg": 98
+      },
+      "more": "<p>Tesa 5mg + IPA 5mg · TI10</p>",
+      "noCalculator": true
+    },
+    {
+      "key": "sermorelinacetate",
+      "name": "Sermorelin Acetate",
+      "badge": "Wellness",
+      "category": "energy",
+      "short": "GH-pathway support—often used to improve recovery and overall “rested” feeling.",
+      "onset": "Gradual.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5 mg",
+        "5mg kit x10",
+        "10 mg",
+        "10mg kit x10"
+      ],
+      "stock": {
+        "5 mg": 40,
+        "5mg kit x10": 4,
+        "10 mg": 50,
+        "10mg kit x10": 5
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "ss31",
+      "name": "SS-31",
+      "badge": "Longevity",
+      "category": "energy",
+      "short": "Mito support—marketed for steadier energy and better “cell power.”",
+      "onset": "Often subtle; builds with time.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "10 mg",
+        "10mg kit x10",
+        "50 mg",
+        "50mg kit x10"
+      ],
+      "stock": {
+        "10 mg": 63,
+        "10mg kit x10": 6,
+        "50 mg": 52,
+        "50mg kit x10": 5
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "igf1lr3",
+      "name": "IGF-1 LR3",
+      "badge": "Performance",
+      "category": "energy",
+      "short": "Performance/growth support—often discussed for muscle and recovery goals.",
+      "onset": "Varies.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "1 mg",
+        "1mg kit x10"
+      ],
+      "stock": {
+        "1 mg": 36,
+        "1mg kit x10": 3
+      },
+      "more": "<ul><li>Higher-risk category—do serious research and consider professional guidance.</li><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "ghkcu",
+      "name": "GHK-CU",
+      "badge": "Skin",
+      "category": "energy",
+      "short": "Copper peptide—supports skin texture and collagen-focused routines.",
+      "onset": "Usually gradual (weeks+).",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "50 mg",
+        "50mg kit x10",
+        "100 mg",
+        "100mg kit x10"
+      ],
+      "stock": {
+        "50 mg": 58,
+        "50mg kit x10": 5,
+        "100 mg": 57,
+        "100mg kit x10": 5
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "ghkcu raw",
+      "name": "GHK-CU raw",
+      "badge": "Skin",
+      "category": "energy",
+      "short": "Copper peptide—supports skin texture and collagen-focused routines.",
+      "onset": "Usually gradual (weeks+).",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "1 g"
+      ],
+      "stock": {
+        "1 g": 38
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "dsip",
+      "name": "DSIP",
+      "badge": "Nootropic",
+      "category": "energy",
+      "short": "Sleep support—used for deeper rest and calmer nights.",
+      "onset": "Varies.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5 mg",
+        "5mg kit x10",
+        "10 mg",
+        "10mg kit x10",
+        "15 mg",
+        "15mg kit x10"
+      ],
+      "stock": {
+        "5 mg": 12,
+        "5mg kit x10": 1,
+        "10 mg": 95,
+        "10mg kit x10": 9,
+        "15 mg": 9,
+        "15mg kit x10": 0
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "epithalon",
+      "name": "Epithalon",
+      "badge": "Longevity",
+      "category": "energy",
+      "short": "Longevity-style peptide—often used for “aging support” and overall vitality.",
+      "onset": "Usually gradual.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "10 mg",
+        "10mg kit x10",
+        "50 mg",
+        "50mg kit x10"
+      ],
+      "stock": {
+        "10 mg": 34,
+        "10mg kit x10": 3,
+        "50 mg": 49,
+        "50mg kit x10": 4
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "kpv",
+      "name": "KPV",
+      "badge": "Longevity",
+      "category": "energy",
+      "short": "Calming peptide often discussed for skin/gut comfort and inflammation-prone routines.",
+      "onset": "Varies.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5 mg",
+        "5mg kit x10",
+        "10 mg",
+        "10mg kit x10",
+        "30 mg"
+      ],
+      "stock": {
+        "5 mg": 30,
+        "5mg kit x10": 3,
+        "10 mg": 186,
+        "10mg kit x10": 18,
+        "30 mg": 50
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "Adamax",
+      "name": "Adamax",
+      "badge": "Nootropic",
+      "category": "energy",
+      "short": "Nootropic research peptide often discussed for focus, mood, and cognitive performance support",
+      "onset": "Varies.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5 mg",
+        "5mg kit x10",
+        "10 mg",
+        "10mg kit x10"
+      ],
+      "stock": {
+        "5 mg": 50,
+        "5mg kit x10": 5,
+        "10 mg": 84,
+        "10mg kit x10": 8
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "Cartalax",
+      "name": "Cartalax",
+      "badge": "Nootropic",
+      "category": "energy",
+      "short": "Nootropic research peptide often discussed for focus, mood, and cognitive performance support.",
+      "onset": "Varies.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "20 mg"
+      ],
+      "stock": {
+        "20 mg": 140
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "PE22-28",
+      "name": "PE 22-28",
+      "badge": "Nootropic",
+      "category": "energy",
+      "short": "Nootropic-style peptide studied for brain signaling, mood support, and cognitive function research.",
+      "onset": "Varies.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "10 mg"
+      ],
+      "stock": {
+        "10 mg": 20
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "semax",
+      "name": "Semax",
+      "badge": "Nootropic",
+      "category": "energy",
+      "short": "Focus support—often used for clarity, motivation, and “sharp” workdays.",
+      "onset": "Varies.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5 mg",
+        "5mg kit x10",
+        "10 mg",
+        "10mg kit x10",
+        "30 mg",
+        "30mg kit x10"
+      ],
+      "stock": {
+        "5 mg": 10,
+        "5mg kit x10": 1,
+        "10 mg": 212,
+        "10mg kit x10": 21,
+        "30 mg": 16,
+        "30mg kit x10": 1
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "selank",
+      "name": "Selank",
+      "badge": "Nootropic",
+      "category": "energy",
+      "short": "Calm focus—often used for stress support without feeling “dull.”",
+      "onset": "Varies.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5 mg",
+        "5mg kit x10",
+        "10 mg",
+        "10mg kit x10",
+        "30 mg",
+        "30mg kit x10"
+      ],
+      "stock": {
+        "5 mg": 10,
+        "5mg kit x10": 1,
+        "10 mg": 207,
+        "10mg kit x10": 20,
+        "30 mg": 7,
+        "30mg kit x10": 0
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "5amino1mq",
+      "name": "5-amino-1mq",
+      "badge": "Metabolic",
+      "category": "energy",
+      "short": "Metabolic support—often used for recomposition goals and “leaner” progress.",
+      "onset": "Varies.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5 mg",
+        "5mg kit x10",
+        "10 mg",
+        "10mg kit x10",
+        "50 mg",
+        "50mg kit x10"
+      ],
+      "stock": {
+        "5 mg": 40,
+        "5mg kit x10": 4,
+        "10 mg": 37,
+        "10mg kit x10": 3,
+        "50 mg": 20,
+        "50mg kit x10": 2
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "cjc1295nodac",
+      "name": "CJC-1295 (no DAC)",
+      "badge": "Wellness",
+      "category": "energy",
+      "short": "GH-support peptide—often used for recovery, sleep quality, and body goals.",
+      "onset": "Gradual.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5 mg",
+        "5mg kit x10",
+        "10 mg",
+        "10mg kit x10"
+      ],
+      "stock": {
+        "5 mg": 10,
+        "5mg kit x10": 1,
+        "10 mg": 51,
+        "10mg kit x10": 5
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "cjc1295withdac",
+      "name": "CJC-1295 (with DAC)",
+      "badge": "Wellness",
+      "category": "energy",
+      "short": "Longer-acting CJC variant often discussed for steadier GH/IGF signaling.",
+      "onset": "Gradual.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5 mg",
+        "5mg kit x10"
+      ],
+      "stock": {
+        "5 mg": 10,
+        "5mg kit x10": 1
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "cjc1295nodac5mgipa5m",
+      "name": "CJC-1295 (no DAC) + Ipamorelin (Combo)",
+      "badge": "Wellness",
+      "category": "energy",
+      "short": "Classic GH combo—popular for recovery, sleep, and physique support.",
+      "onset": "Gradual.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "10 mg",
+        "10mg kit x10",
+        "20 mg"
+      ],
+      "stock": {
+        "10 mg": 112,
+        "10mg kit x10": 11,
+        "20 mg": 80
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "aod9604",
+      "name": "AOD-9604",
+      "badge": "Weight",
+      "category": "weight",
+      "short": "Fat-loss support peptide—often used for stubborn areas and cutting phases.",
+      "onset": "Varies.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5 mg",
+        "5mg kit x10",
+        "10 mg",
+        "10mg kit x10"
+      ],
+      "stock": {
+        "5 mg": 20,
+        "5mg kit x10": 2,
+        "10 mg": 38,
+        "10mg kit x10": 3
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "foxo4dri",
+      "name": "FOXO4-DRI",
+      "badge": "Longevity",
+      "category": "energy",
+      "short": "Experimental longevity peptide—often discussed in senescent-cell research circles.",
+      "onset": "Varies.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "10 mg"
+      ],
+      "stock": {
+        "10 mg": 9
+      },
+      "more": "<ul><li>Higher-risk category—do serious research and consider professional guidance.</li><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "ahkcu",
+      "name": "AHK-CU",
+      "badge": "Skin",
+      "category": "energy",
+      "short": "Copper peptide—supports healthier-looking skin and smoother texture.",
+      "onset": "Gradual (weeks+).",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "100 mg",
+        "100mg kit x10"
+      ],
+      "stock": {
+        "100 mg": 39,
+        "100mg kit x10": 3
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "glutathione",
+      "name": "Glutathione",
+      "badge": "Antioxidant",
+      "category": "energy",
+      "short": "Antioxidant support—often used for overall wellness and “bright” skin routines.",
+      "onset": "Varies.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "1500 mg",
+        "1500mg kit x10"
+      ],
+      "stock": {
+        "1500 mg": 32,
+        "1500mg kit x10": 3
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "hgh191aa",
+      "name": "HGH 191AA (Somatropin)",
+      "badge": "Hormone",
+      "category": "energy",
+      "short": "Prescription hormone—used for GH therapy under medical supervision.",
+      "onset": "Varies.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "10iu",
+        "10iu kit x10",
+        "12iu",
+        "12iu kit x10",
+        "15iu",
+        "15iu kit x10",
+        "24iu",
+        "24iu kit x10",
+        "36iu",
+        "36iu kit x10"
+      ],
+      "stock": {
+        "10iu": 19,
+        "10iu kit x10": 1,
+        "12iu": 20,
+        "12iu kit x10": 2,
+        "15iu": 5,
+        "15iu kit x10": 0,
+        "24iu": 87,
+        "24iu kit x10": 8,
+        "36iu": 127,
+        "36iu kit x10": 12
+      },
+      "more": "<ul><li>Only use with a licensed prescriber.</li><li>Educational info only—always confirm your label, strength (IU), and storage.</li></ul>"
+    },
+    {
+      "key": "kisspeptin10",
+      "name": "KissPeptin-10",
+      "badge": "Hormone",
+      "category": "energy",
+      "short": "Hormone signaling peptide—often discussed for reproductive axis support.",
+      "onset": "Varies.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "10 mg",
+        "10mg kit x10"
+      ],
+      "stock": {
+        "10 mg": 21,
+        "10mg kit x10": 2
+      },
+      "more": "<ul><li>Higher-risk category—do serious research and consider professional guidance.</li><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "vip",
+      "name": "VIP",
+      "badge": "Wellness",
+      "category": "energy",
+      "short": "Neuropeptide discussed for recovery and “system calming” support.",
+      "onset": "Varies.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5 mg",
+        "5mg kit x10",
+        "10 mg",
+        "10mg kit x10"
+      ],
+      "stock": {
+        "5 mg": 40,
+        "5mg kit x10": 4,
+        "10 mg": 26,
+        "10mg kit x10": 2
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "snap8",
+      "name": "snap-8",
+      "badge": "Skin",
+      "category": "energy",
+      "short": "Cosmetic peptide commonly used in topical/beauty formulations for smoother-looking skin.",
+      "onset": "Gradual (weeks+).",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "10 mg",
+        "10mg kit x10"
+      ],
+      "stock": {
+        "10 mg": 69,
+        "10mg kit x10": 6
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "hcg",
+      "name": "HCG",
+      "badge": "Hormone",
+      "category": "energy",
+      "short": "Hormone-related compound often discussed in fertility or endocrine contexts—best handled with medical guidance.",
+      "onset": "Varies.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "5000 iu",
+        "5000iu kit x10",
+        "10000 iu",
+        "10000iu kit x10"
+      ],
+      "stock": {
+        "5000 iu": 27,
+        "5000iu kit x10": 2,
+        "10000 iu": 20,
+        "10000iu kit x10": 2
+      },
+      "more": "<ul><li>Higher-risk category—do serious research and consider professional guidance.</li><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "pt141",
+      "name": "PT-141 (Bremelanotide)",
+      "badge": "Wellness",
+      "category": "energy",
+      "short": "Often discussed for libido/sexual wellness support via melanocortin pathways.",
+      "onset": "Varies.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "10 mg",
+        "10mg kit x10"
+      ],
+      "stock": {
+        "10 mg": 56,
+        "10mg kit x10": 5
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "ara290",
+      "name": "Ara-290",
+      "badge": "Wellness",
+      "category": "energy",
+      "short": "Research peptide discussed for tissue/nerve support and recovery contexts.",
+      "onset": "Varies.",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "10 mg",
+        "10mg kit x10"
+      ],
+      "stock": {
+        "10 mg": 145,
+        "10mg kit x10": 14
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "Pinealon",
+      "name": "Pinealon",
+      "badge": "Longevity",
+      "category": "nootropic",
+      "short": "Synthetic tripeptide studied for potential neuroprotective and longevity-related properties.",
+      "onset": "Varies",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "10 mg",
+        "10mg kit x10",
+        "20 mg",
+        "20mg kit x10"
+      ],
+      "stock": {
+        "10 mg": 30,
+        "10mg kit x10": 3,
+        "20 mg": 36,
+        "20mg kit x10": 3
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "SLU-PP-332",
+      "name": "SLU-PP-332",
+      "badge": "Metabolic",
+      "category": "energy",
+      "short": "Studied for its potential role in metabolic regulation and energy balance.",
+      "onset": "Varies",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "10 mg"
+      ],
+      "stock": {
+        "10 mg": 50
+      },
+      "more": "<ul><li>Educational info only—always confirm your label and concentration.</li></ul>"
+    },
+    {
+      "key": "easytouch31gauge1ml5",
+      "name": "easytouch 31 gauge 1ml 5/16\" 8mm",
+      "badge": "Supply",
+      "category": "supplies",
+      "short": "Insulin syringes used for reconstitution workflows (supply item).",
+      "onset": "—",
+      "fact": "Form: Insulin Syringe",
+      "doses": [
+        "10 pack"
+      ],
+      "stock": {
+        "10 pack": 48
+      },
+      "more": "<ul><li>Supply item. Keep sterile; label concentration and date once opened/used.</li></ul>"
+    },
+    {
+      "key": "LipoC",
+      "name": "Lipo C",
+      "badge": "Wellness",
+      "category": "energy",
+      "short": "Liquid wellness blend commonly used in body composition and energy-support routines.",
+      "onset": "—",
+      "fact": "Form: Liquid",
+      "doses": [
+        "10 mL"
+      ],
+      "stock": {
+        "10 mL": 120
+      },
+      "more": "<ul><li>Supply item. Keep sterile; label concentration and date once opened/used.</li></ul>"
+    },
+    {
+      "key": "LipoC - no B vitamins",
+      "name": "Lipo C - no B vitamins",
+      "badge": "Wellness",
+      "category": "energy",
+      "short": "Liquid wellness blend commonly used in body composition and energy-support routines.",
+      "onset": "—",
+      "fact": "Form: Liquid",
+      "doses": [
+        "10 mL"
+      ],
+      "stock": {
+        "10 mL": 60
+      },
+      "more": "<ul><li>Supply item. Keep sterile; label concentration and date once opened/used.</li></ul>"
+    },
+    {
+      "key": "lemonbottle",
+      "name": "Lemon Bottle",
+      "badge": "Supply",
+      "category": "supplies",
+      "short": "Cosmetic liquid product used in aesthetic contexts; follow label guidance.",
+      "onset": "—",
+      "fact": "Form: Liquid",
+      "doses": [
+        "10 mg/ 10 mL"
+      ],
+      "stock": {
+        "10 mg/ 10 mL": 24
+      },
+      "more": "<ul><li>Supply item. Keep sterile; label concentration and date once opened/used.</li></ul>"
+    },
+    {
+      "key": "bacwater",
+      "name": "Bac Water",
+      "badge": "Supply",
+      "category": "supplies",
+      "short": "Sterile bacteriostatic water for reconstitution (supply item).",
+      "onset": "—",
+      "fact": "Form: Liquid",
+      "doses": [
+        "3 mL",
+        "10 mL"
+      ],
+      "stock": {
+        "3 mL": 220,
+        "10 mL": 182
+      },
+      "more": "<ul><li>Supply item. Keep sterile; label concentration and date once opened/used.</li></ul>"
+    },
+    {
+      "key": "aceticacid",
+      "name": "Acetic Acid 6%",
+      "badge": "Supply",
+      "category": "supplies",
+      "short": "Acidic diluent used only when a peptide specifically calls for it.",
+      "onset": "—",
+      "fact": "Form: Liquid",
+      "doses": [
+        "3 mL",
+        "10 mL"
+      ],
+      "stock": {
+        "3 mL": 81,
+        "10 mL": 11
+      },
+      "more": "<ul><li>Supply item. Keep sterile; label concentration and date once opened/used.</li></ul>"
+    },
+    {
+      "key": "EBACbacwater",
+      "name": "EBAC Bac Water",
+      "badge": "Supply",
+      "category": "supplies",
+      "short": "Sterile bacteriostatic water for reconstitution, made and tested in USA (supply item).",
+      "onset": "—",
+      "fact": "Form: Liquid",
+      "doses": [
+        "30 mL"
+      ],
+      "stock": {
+        "30 mL": 86
+      },
+      "more": "<ul><li>Supply item. Keep sterile; label concentration and date once opened/used.</li></ul>"
+    },
+    {
+      "key": "hospirabacwater",
+      "name": "Hospira Bac Water",
+      "badge": "Supply",
+      "category": "supplies",
+      "short": "Brand bacteriostatic water for reconstitution (supply item).",
+      "onset": "—",
+      "fact": "Form: Liquid",
+      "doses": [
+        "30 mL"
+      ],
+      "stock": {
+        "30 mL": 56
+      },
+      "more": "<ul><li>Supply item. Keep sterile; label concentration and date once opened/used.</li></ul>"
+    },
+    {
+      "key": "LipoCFatBlaster",
+      "name": "Lipo-C [Fat Blaster]",
+      "badge": "",
+      "category": "",
+      "short": "L CARNITINE 300mg, METHIONINE 25mg, INOSITOL 50mg, CHOLINE 50mg, B12 1mg, B6 50mg, NADH 50mg",
+      "onset": "",
+      "fact": "Form: Liquid",
+      "doses": [
+        "10 ml"
+      ],
+      "stock": {
+        "10 ml": 70
+      },
+      "more": "<ul><li>Supply item. Keep sterile; label concentration and date once opened/used.</li></ul>"
+    },
+    {
+      "key": "RelaxationPM",
+      "name": "Relaxation PM",
+      "badge": "",
+      "category": "",
+      "short": "Gaba 100mg, Melatonin 1mg, Arginine 100mg, Glutamine 25mg",
+      "onset": "",
+      "fact": "Form: Liquid",
+      "doses": [
+        "10 ml"
+      ],
+      "stock": {
+        "10 ml": 28
+      },
+      "more": "<ul><li>Supply item. Keep sterile; label concentration and date once opened/used.</li></ul>"
+    },
+    {
+      "key": "SUPERHumanBlend",
+      "name": "SUPER Human Blend",
+      "badge": "",
+      "category": "",
+      "short": "L-Arginine 110mg, L-Ornithin 110mg, L-Citrulline 120mg, L-Lysin 70mg, L-Glutamine 40mg, L-Proline 60mg, L-Taurine 60mg, L-Carnitine 220mg, NAC 75mg",
+      "onset": "",
+      "fact": "Form: Liquid",
+      "doses": [
+        "10 ml"
+      ],
+      "stock": {
+        "10 ml": 43
+      },
+      "more": "<ul><li>Supply item. Keep sterile; label concentration and date once opened/used.</li></ul>"
+    },
+    {
+      "key": "HealthyHairSkinNailsBlend",
+      "name": "Healthy Hair Skin Nails Blend",
+      "badge": "",
+      "category": "",
+      "short": "NIACINIMIDE 50mg, THIAMINE HCL 50mg, PANTOTHENIC ACID 25mg, CHOLINE 10mg, INOSITOL 10mg, NIACIN 5mg, BIOTIN 100mcg, FOLIC ACID 100mcg, RIBOGLAVIN 100mcg",
+      "onset": "",
+      "fact": "Form: Liquid",
+      "doses": [
+        "10 ml"
+      ],
+      "stock": {
+        "10 ml": 23
+      },
+      "more": "<ul><li>Supply item. Keep sterile; label concentration and date once opened/used.</li></ul>"
+    },
+    {
+      "key": "b12",
+      "name": "B12",
+      "badge": "Vitamin",
+      "category": "energy",
+      "short": "B12 (3mg/mL)",
+      "onset": "—",
+      "fact": "Form: Liquid",
+      "doses": [
+        "3 mg/mL"
+      ],
+      "stock": {
+        "3 mg/mL": 70
+      },
+      "more": "<ul><li>Research use only. See product label for details.</li></ul>",
+      "noCalculator": true
+    },
+    {
+      "key": "lcarnitine",
+      "name": "L-Carnitine",
+      "badge": "Metabolic",
+      "category": "energy",
+      "short": "L-Carnitine (1200mg)",
+      "onset": "—",
+      "fact": "Form: Liquid",
+      "doses": [
+        "1200 mg"
+      ],
+      "stock": {
+        "1200 mg": 20
+      },
+      "more": "<ul><li>Research use only. See product label for details.</li></ul>",
+      "noCalculator": true
+    },
+    {
+      "key": "cerebrolysin",
+      "name": "Cerebrolysin",
+      "badge": "Nootropic",
+      "category": "energy",
+      "short": "Cerebrolysin (60mg)",
+      "onset": "—",
+      "fact": "Form: Lyophilized powder",
+      "doses": [
+        "60 mg"
+      ],
+      "stock": {
+        "60 mg": 20
+      },
+      "more": "<ul><li>Research use only. See product label for details.</li></ul>"
+    },
+    {
+      "key": "tc250dual",
+      "name": "TC250 250mg/mL Dual 10mL Kit",
+      "badge": "Oil",
+      "category": "energy",
+      "short": "TC250 250mg/mL Dual 10mL Kit (2pack)",
+      "onset": "—",
+      "fact": "Form: Oil",
+      "doses": [
+        "2 pack"
+      ],
+      "stock": {
+        "2 pack": 33
+      },
+      "more": "<ul><li>Research use only. See product label for details.</li></ul>",
+      "noCalculator": true
+    },
+    {
+      "key": "bosa250",
+      "name": "BOSA 250mg/mL",
+      "badge": "Oil",
+      "category": "energy",
+      "short": "BOSA 250mg/mL 10mL",
+      "onset": "—",
+      "fact": "Form: Oil",
+      "doses": [
+        "10 mL"
+      ],
+      "stock": {
+        "10 mL": 42
+      },
+      "more": "<ul><li>Research use only. See product label for details.</li></ul>",
+      "noCalculator": true
+    },
+    {
+      "key": "tc250legend",
+      "name": "TC250 Legend",
+      "badge": "Oil",
+      "category": "energy",
+      "short": "TC250 Legend 250mg/mL",
+      "onset": "—",
+      "fact": "Form: Oil",
+      "doses": [
+        "250 mg/mL"
+      ],
+      "stock": {
+        "250 mg/mL": 20
+      },
+      "more": "<ul><li>Research use only. See product label for details.</li></ul>",
+      "noCalculator": true
+    }
+  ],
+  "prices_raw": [
+    [
+      "GLP-3RT (Retatrutide)",
+      "5 mg",
+      15
+    ],
+    [
+      "GLP-3RT (Retatrutide)",
+      "5mg kit x10",
+      150
+    ],
+    [
+      "GLP-3RT (Retatrutide)",
+      "10 mg",
+      20
+    ],
+    [
+      "GLP-3RT (Retatrutide)",
+      "10mg kit x10",
+      200
+    ],
+    [
+      "GLP-3RT (Retatrutide)",
+      "15 mg",
+      25
+    ],
+    [
+      "GLP-3RT (Retatrutide)",
+      "20 mg",
+      30
+    ],
+    [
+      "GLP-3RT (Retatrutide)",
+      "20mg kit x10",
+      300
+    ],
+    [
+      "GLP-3RT (Retatrutide)",
+      "30 mg",
+      35
+    ],
+    [
+      "GLP-3RT (Retatrutide)",
+      "30mg kit x10",
+      350
+    ],
+    [
+      "GLP-3RT (Retatrutide)",
+      "40 mg",
+      45
+    ],
+    [
+      "GLP-3RT (Retatrutide)",
+      "40mg kit x10",
+      450
+    ],
+    [
+      "GLP-3RT (Retatrutide)",
+      "50 mg",
+      55
+    ],
+    [
+      "GLP-3RT (Retatrutide)",
+      "50mg kit x10",
+      550
+    ],
+    [
+      "GLP-3RT (Retatrutide)",
+      "60 mg",
+      65
+    ],
+    [
+      "GLP-3RT (Retatrutide)",
+      "60mg kit x10",
+      650
+    ],
+    [
+      "GLP-2TZ (Tirzepatide)",
+      "5 mg",
+      13
+    ],
+    [
+      "GLP-2TZ (Tirzepatide)",
+      "5mg kit x10",
+      130
+    ],
+    [
+      "GLP-2TZ (Tirzepatide)",
+      "10 mg",
+      15
+    ],
+    [
+      "GLP-2TZ (Tirzepatide)",
+      "10mg kit x10",
+      150
+    ],
+    [
+      "GLP-2TZ (Tirzepatide)",
+      "15 mg",
+      20
+    ],
+    [
+      "GLP-2TZ (Tirzepatide)",
+      "20 mg",
+      25
+    ],
+    [
+      "GLP-2TZ (Tirzepatide)",
+      "20mg kit x10",
+      250
+    ],
+    [
+      "GLP-2TZ (Tirzepatide)",
+      "30 mg",
+      30
+    ],
+    [
+      "GLP-2TZ (Tirzepatide)",
+      "30mg kit x10",
+      300
+    ],
+    [
+      "GLP-2TZ (Tirzepatide)",
+      "40 mg",
+      35
+    ],
+    [
+      "GLP-2TZ (Tirzepatide)",
+      "40mg kit x10",
+      350
+    ],
+    [
+      "GLP-2TZ (Tirzepatide)",
+      "50 mg",
+      40
+    ],
+    [
+      "GLP-2TZ (Tirzepatide)",
+      "50mg kit x10",
+      400
+    ],
+    [
+      "GLP-2TZ (Tirzepatide)",
+      "60 mg",
+      50
+    ],
+    [
+      "GLP-2TZ (Tirzepatide)",
+      "60mg kit x10",
+      500
+    ],
+    [
+      "GLP-2TZ (Tirzepatide)",
+      "100 mg",
+      75
+    ],
+    [
+      "GLP-2TZ (Tirzepatide)",
+      "100mg kit x10",
+      750
+    ],
+    [
+      "GLP-1SG (Semaglutide)",
+      "5 mg",
+      15
+    ],
+    [
+      "GLP-1SG (Semaglutide)",
+      "5mg kit x10",
+      150
+    ],
+    [
+      "GLP-1SG (Semaglutide)",
+      "10 mg",
+      20
+    ],
+    [
+      "GLP-1SG (Semaglutide)",
+      "10mg kit x10",
+      200
+    ],
+    [
+      "GLP-1SG (Semaglutide)",
+      "15 mg",
+      25
+    ],
+    [
+      "GLP-1SG (Semaglutide)",
+      "15mg kit x10",
+      250
+    ],
+    [
+      "GLP-1SG (Semaglutide)",
+      "20 mg",
+      30
+    ],
+    [
+      "GLP-1SG (Semaglutide)",
+      "20mg kit x10",
+      300
+    ],
+    [
+      "GLP-1SG (Semaglutide)",
+      "30 mg",
+      40
+    ],
+    [
+      "Survodutide",
+      "10 mg",
+      40
+    ],
+    [
+      "GLP-3RT 10mg + Elora 3mg",
+      "13 mg",
+      45
+    ],
+    [
+      "Eloralintide",
+      "5 mg",
+      35
+    ],
+    [
+      "Eloralintide",
+      "10 mg",
+      50
+    ],
+    [
+      "Cagrilintide",
+      "5 mg",
+      20
+    ],
+    [
+      "Cagrilintide",
+      "5mg kit x10",
+      200
+    ],
+    [
+      "Cagrilintide",
+      "10 mg",
+      30
+    ],
+    [
+      "Cagrilintide",
+      "10mg kit x10",
+      300
+    ],
+    [
+      "GLP-3RT 5mg + Cag 5mg (10mg)",
+      "10 mg",
+      30
+    ],
+    [
+      "GLP-3RT 5mg + Cag 5mg (10mg)",
+      "10mg kit x10",
+      300
+    ],
+    [
+      "MOTS-C",
+      "10 mg",
+      20
+    ],
+    [
+      "MOTS-C",
+      "10mg kit x10",
+      200
+    ],
+    [
+      "MOTS-C",
+      "30 mg",
+      40
+    ],
+    [
+      "MOTS-C",
+      "40 mg",
+      50
+    ],
+    [
+      "MOTS-C",
+      "40mg kit x10",
+      500
+    ],
+    [
+      "BPC-157",
+      "10 mg",
+      20
+    ],
+    [
+      "BPC-157",
+      "10mg kit x10",
+      200
+    ],
+    [
+      "BPC-157",
+      "20 mg",
+      35
+    ],
+    [
+      "BPC-157",
+      "20mg kit x10",
+      350
+    ],
+    [
+      "BPC 5mg + TB 5mg (Combo)",
+      "10 mg",
+      25
+    ],
+    [
+      "BPC 5mg + TB 5mg (Combo)",
+      "10mg kit x10",
+      250
+    ],
+    [
+      "BPC 10mg + TB 10mg (Combo)",
+      "20 mg",
+      35
+    ],
+    [
+      "BPC 10mg + TB 10mg (Combo)",
+      "20mg kit x10",
+      350
+    ],
+    [
+      "TA-1 (Thymosin Alpha-1)",
+      "5 mg",
+      20
+    ],
+    [
+      "TA-1 (Thymosin Alpha-1)",
+      "10 mg",
+      35
+    ],
+    [
+      "TB500 (Thymosin B4 Acetate)",
+      "5 mg",
+      20
+    ],
+    [
+      "TB500 (Thymosin B4 Acetate)",
+      "5mg kit x10",
+      200
+    ],
+    [
+      "TB500 (Thymosin B4 Acetate)",
+      "10 mg",
+      30
+    ],
+    [
+      "TB500 (Thymosin B4 Acetate)",
+      "10mg kit x10",
+      300
+    ],
+    [
+      "Melanotan",
+      "10 mg",
+      20
+    ],
+    [
+      "Melanotan",
+      "10mg kit x10",
+      200
+    ],
+    [
+      "Melanotan 2",
+      "10 mg",
+      20
+    ],
+    [
+      "Melanotan 2",
+      "10mg kit x10",
+      200
+    ],
+    [
+      "GLOW",
+      "70 mg",
+      30
+    ],
+    [
+      "GLOW",
+      "70mg kit x10",
+      300
+    ],
+    [
+      "KLOW",
+      "80 mg",
+      35
+    ],
+    [
+      "KLOW",
+      "80mg kit x10",
+      350
+    ],
+    [
+      "NAD+",
+      "100 mg",
+      15
+    ],
+    [
+      "NAD+",
+      "500 mg",
+      20
+    ],
+    [
+      "NAD+",
+      "500mg kit x10",
+      200
+    ],
+    [
+      "NAD+",
+      "1000 mg",
+      35
+    ],
+    [
+      "NAD+",
+      "1000mg kit x10",
+      350
+    ],
+    [
+      "Ipamorelin",
+      "5 mg",
+      16
+    ],
+    [
+      "Ipamorelin",
+      "5mg kit x10",
+      160
+    ],
+    [
+      "Ipamorelin",
+      "10 mg",
+      24
+    ],
+    [
+      "Ipamorelin",
+      "10mg kit x10",
+      240
+    ],
+    [
+      "Tesamorelin",
+      "5 mg",
+      25
+    ],
+    [
+      "Tesamorelin",
+      "5mg kit x10",
+      250
+    ],
+    [
+      "Tesamorelin",
+      "10 mg",
+      35
+    ],
+    [
+      "Tesamorelin",
+      "10mg kit x10",
+      350
+    ],
+    [
+      "Tesamorelin",
+      "20 mg",
+      50
+    ],
+    [
+      "Tesamorelin",
+      "20mg kit x10",
+      500
+    ],
+    [
+      "Tesa 5mg + IPA 5mg",
+      "10 mg",
+      35
+    ],
+    [
+      "Sermorelin Acetate",
+      "5 mg",
+      18
+    ],
+    [
+      "Sermorelin Acetate",
+      "5mg kit x10",
+      180
+    ],
+    [
+      "Sermorelin Acetate",
+      "10 mg",
+      24
+    ],
+    [
+      "Sermorelin Acetate",
+      "10mg kit x10",
+      240
+    ],
+    [
+      "SS-31",
+      "10 mg",
+      20
+    ],
+    [
+      "SS-31",
+      "10mg kit x10",
+      200
+    ],
+    [
+      "SS-31",
+      "50 mg",
+      45
+    ],
+    [
+      "SS-31",
+      "50mg kit x10",
+      450
+    ],
+    [
+      "IGF-1 LR3",
+      "1 mg",
+      30
+    ],
+    [
+      "IGF-1 LR3",
+      "1mg kit x10",
+      300
+    ],
+    [
+      "GHK-CU",
+      "50 mg",
+      20
+    ],
+    [
+      "GHK-CU",
+      "50mg kit x10",
+      200
+    ],
+    [
+      "GHK-CU",
+      "100 mg",
+      30
+    ],
+    [
+      "GHK-CU",
+      "100mg kit x10",
+      300
+    ],
+    [
+      "GHK-CU raw",
+      "1 g",
+      15
+    ],
+    [
+      "DSIP",
+      "5 mg",
+      15
+    ],
+    [
+      "DSIP",
+      "5mg kit x10",
+      150
+    ],
+    [
+      "DSIP",
+      "10 mg",
+      22
+    ],
+    [
+      "DSIP",
+      "10mg kit x10",
+      220
+    ],
+    [
+      "DSIP",
+      "15 mg",
+      28
+    ],
+    [
+      "DSIP",
+      "15mg kit x10",
+      280
+    ],
+    [
+      "Epithalon",
+      "10 mg",
+      20
+    ],
+    [
+      "Epithalon",
+      "10mg kit x10",
+      200
+    ],
+    [
+      "Epithalon",
+      "50 mg",
+      40
+    ],
+    [
+      "Epithalon",
+      "50mg kit x10",
+      400
+    ],
+    [
+      "KPV",
+      "5 mg",
+      18
+    ],
+    [
+      "KPV",
+      "5mg kit x10",
+      180
+    ],
+    [
+      "KPV",
+      "10 mg",
+      24
+    ],
+    [
+      "KPV",
+      "10mg kit x10",
+      240
+    ],
+    [
+      "KPV",
+      "30 mg",
+      45
+    ],
+    [
+      "Adamax",
+      "5 mg",
+      25
+    ],
+    [
+      "Adamax",
+      "5mg kit x10",
+      250
+    ],
+    [
+      "Adamax",
+      "10 mg",
+      35
+    ],
+    [
+      "Adamax",
+      "10mg kit x10",
+      350
+    ],
+    [
+      "Cartalax",
+      "20 mg",
+      30
+    ],
+    [
+      "PE 22-28",
+      "10 mg",
+      20
+    ],
+    [
+      "Semax",
+      "5 mg",
+      15
+    ],
+    [
+      "Semax",
+      "5mg kit x10",
+      150
+    ],
+    [
+      "Semax",
+      "10 mg",
+      20
+    ],
+    [
+      "Semax",
+      "10mg kit x10",
+      200
+    ],
+    [
+      "Semax",
+      "30 mg",
+      35
+    ],
+    [
+      "Semax",
+      "30mg kit x10",
+      350
+    ],
+    [
+      "Selank",
+      "5 mg",
+      15
+    ],
+    [
+      "Selank",
+      "5mg kit x10",
+      150
+    ],
+    [
+      "Selank",
+      "10 mg",
+      20
+    ],
+    [
+      "Selank",
+      "10mg kit x10",
+      200
+    ],
+    [
+      "Selank",
+      "30 mg",
+      35
+    ],
+    [
+      "Selank",
+      "30mg kit x10",
+      350
+    ],
+    [
+      "5-amino-1mq",
+      "5 mg",
+      15
+    ],
+    [
+      "5-amino-1mq",
+      "5mg kit x10",
+      150
+    ],
+    [
+      "5-amino-1mq",
+      "10 mg",
+      20
+    ],
+    [
+      "5-amino-1mq",
+      "10mg kit x10",
+      200
+    ],
+    [
+      "5-amino-1mq",
+      "50 mg",
+      35
+    ],
+    [
+      "5-amino-1mq",
+      "50mg kit x10",
+      350
+    ],
+    [
+      "CJC-1295 (no DAC)",
+      "5 mg",
+      20
+    ],
+    [
+      "CJC-1295 (no DAC)",
+      "5mg kit x10",
+      200
+    ],
+    [
+      "CJC-1295 (no DAC)",
+      "10 mg",
+      30
+    ],
+    [
+      "CJC-1295 (no DAC)",
+      "10mg kit x10",
+      300
+    ],
+    [
+      "CJC-1295 (with DAC)",
+      "5 mg",
+      20
+    ],
+    [
+      "CJC-1295 (with DAC)",
+      "5mg kit x10",
+      200
+    ],
+    [
+      "CJC-1295 (no DAC) + Ipamorelin (Combo)",
+      "10 mg",
+      24
+    ],
+    [
+      "CJC-1295 (no DAC) + Ipamorelin (Combo)",
+      "10mg kit x10",
+      240
+    ],
+    [
+      "CJC-1295 (no DAC) + Ipamorelin (Combo)",
+      "20 mg",
+      40
+    ],
+    [
+      "AOD-9604",
+      "5 mg",
+      20
+    ],
+    [
+      "AOD-9604",
+      "5mg kit x10",
+      200
+    ],
+    [
+      "AOD-9604",
+      "10 mg",
+      30
+    ],
+    [
+      "AOD-9604",
+      "10mg kit x10",
+      300
+    ],
+    [
+      "FOXO4-DRI",
+      "10 mg",
+      45
+    ],
+    [
+      "AHK-CU",
+      "100 mg",
+      18
+    ],
+    [
+      "AHK-CU",
+      "100mg kit x10",
+      180
+    ],
+    [
+      "Glutathione",
+      "1500 mg",
+      25
+    ],
+    [
+      "Glutathione",
+      "1500mg kit x10",
+      250
+    ],
+    [
+      "HGH 191AA (Somatropin)",
+      "10iu",
+      20
+    ],
+    [
+      "HGH 191AA (Somatropin)",
+      "10iu kit x10",
+      200
+    ],
+    [
+      "HGH 191AA (Somatropin)",
+      "12iu",
+      22
+    ],
+    [
+      "HGH 191AA (Somatropin)",
+      "12iu kit x10",
+      220
+    ],
+    [
+      "HGH 191AA (Somatropin)",
+      "15iu",
+      25
+    ],
+    [
+      "HGH 191AA (Somatropin)",
+      "15iu kit x10",
+      250
+    ],
+    [
+      "HGH 191AA (Somatropin)",
+      "24iu",
+      35
+    ],
+    [
+      "HGH 191AA (Somatropin)",
+      "24iu kit x10",
+      350
+    ],
+    [
+      "HGH 191AA (Somatropin)",
+      "36iu",
+      45
+    ],
+    [
+      "HGH 191AA (Somatropin)",
+      "36iu kit x10",
+      450
+    ],
+    [
+      "KissPeptin-10",
+      "10 mg",
+      20
+    ],
+    [
+      "KissPeptin-10",
+      "10mg kit x10",
+      200
+    ],
+    [
+      "VIP",
+      "5 mg",
+      20
+    ],
+    [
+      "VIP",
+      "5mg kit x10",
+      200
+    ],
+    [
+      "VIP",
+      "10 mg",
+      30
+    ],
+    [
+      "VIP",
+      "10mg kit x10",
+      300
+    ],
+    [
+      "snap-8",
+      "10 mg",
+      20
+    ],
+    [
+      "snap-8",
+      "10mg kit x10",
+      200
+    ],
+    [
+      "HCG",
+      "5000 iu",
+      20
+    ],
+    [
+      "HCG",
+      "5000iu kit x10",
+      200
+    ],
+    [
+      "HCG",
+      "10000 iu",
+      30
+    ],
+    [
+      "HCG",
+      "10000iu kit x10",
+      300
+    ],
+    [
+      "PT-141 (Bremelanotide)",
+      "10 mg",
+      20
+    ],
+    [
+      "PT-141 (Bremelanotide)",
+      "10mg kit x10",
+      200
+    ],
+    [
+      "Ara-290",
+      "10 mg",
+      20
+    ],
+    [
+      "Ara-290",
+      "10mg kit x10",
+      200
+    ],
+    [
+      "Pinealon",
+      "10 mg",
+      20
+    ],
+    [
+      "Pinealon",
+      "10mg kit x10",
+      200
+    ],
+    [
+      "Pinealon",
+      "20 mg",
+      30
+    ],
+    [
+      "Pinealon",
+      "20mg kit x10",
+      300
+    ],
+    [
+      "SLU-PP-332",
+      "10 mg",
+      35
+    ],
+    [
+      "easytouch 31 gauge 1ml 5/16\" 8mm",
+      "10 pack",
+      5
+    ],
+    [
+      "Lipo C",
+      "10 mL",
+      25
+    ],
+    [
+      "Lipo C - no B vitamins",
+      "10 mL",
+      25
+    ],
+    [
+      "Lemon Bottle",
+      "10 mg/ 10 mL",
+      20
+    ],
+    [
+      "Bac Water",
+      "3 mL",
+      4
+    ],
+    [
+      "Bac Water",
+      "10 mL",
+      5
+    ],
+    [
+      "Acetic Acid 6%",
+      "3 mL",
+      6
+    ],
+    [
+      "Acetic Acid 6%",
+      "10 mL",
+      10
+    ],
+    [
+      "EBAC Bac Water",
+      "30 mL",
+      15
+    ],
+    [
+      "Hospira Bac Water",
+      "30 mL",
+      20
+    ],
+    [
+      "Lipo-C [Fat Blaster]",
+      "10 ml",
+      25
+    ],
+    [
+      "Relaxation PM",
+      "10 ml",
+      25
+    ],
+    [
+      "SUPER Human Blend",
+      "10 ml",
+      25
+    ],
+    [
+      "Healthy Hair Skin Nails Blend",
+      "10 ml",
+      25
+    ],
+    [
+      "B12",
+      "3 mg/mL",
+      15
+    ],
+    [
+      "L-Carnitine",
+      "1200 mg",
+      20
+    ],
+    [
+      "Cerebrolysin",
+      "60 mg",
+      25
+    ],
+    [
+      "TC250 250mg/mL Dual 10mL Kit",
+      "2 pack",
+      75
+    ],
+    [
+      "BOSA 250mg/mL",
+      "10 mL",
+      40
+    ],
+    [
+      "TC250 Legend",
+      "250 mg/mL",
+      40
+    ]
+  ],
+  "price_multiplier_default": 1.0
+}
